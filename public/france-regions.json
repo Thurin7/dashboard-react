@@ -1,0 +1,23 @@
+{
+  "type": "Topology",
+  "objects": {
+    "regions": {
+      "type": "GeometryCollection",
+      "geometries": [
+        {"type": "Point", "properties": {"name": "Île-de-France", "id": "11"}, "coordinates": [2.3522, 48.8566]},
+        {"type": "Point", "properties": {"name": "Hauts-de-France", "id": "32"}, "coordinates": [2.8, 50.5]},
+        {"type": "Point", "properties": {"name": "Normandie", "id": "28"}, "coordinates": [-0.1, 49.2]},
+        {"type": "Point", "properties": {"name": "Grand Est", "id": "44"}, "coordinates": [5.7, 48.9]},
+        {"type": "Point", "properties": {"name": "Bourgogne-Franche-Comté", "id": "27"}, "coordinates": [4.5, 47.2]},
+        {"type": "Point", "properties": {"name": "Auvergne-Rhône-Alpes", "id": "84"}, "coordinates": [4.8, 45.5]},
+        {"type": "Point", "properties": {"name": "Nouvelle-Aquitaine", "id": "75"}, "coordinates": [0.2, 45.5]},
+        {"type": "Point", "properties": {"name": "Occitanie", "id": "76"}, "coordinates": [2.0, 43.5]},
+        {"type": "Point", "properties": {"name": "Provence-Alpes-Côte d'Azur", "id": "93"}, "coordinates": [6.2, 43.9]},
+        {"type": "Point", "properties": {"name": "Pays de la Loire", "id": "52"}, "coordinates": [-1.0, 47.3]},
+        {"type": "Point", "properties": {"name": "Bretagne", "id": "53"}, "coordinates": [-3.5, 48.0]},
+        {"type": "Point", "properties": {"name": "Centre-Val de Loire", "id": "24"}, "coordinates": [1.5, 47.5]}
+      ]
+    }
+  },
+  "arcs": []
+}

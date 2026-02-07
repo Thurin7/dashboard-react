@@ -1,0 +1,53 @@
+{
+  "kpis": {
+    "ca_total": 1250000,
+    "ca_prev": 1100000,
+    "nombre_commandes": 15340,
+    "panier_moyen": 81.5,
+    "marge_brute_pct": 34.2
+  },
+  "revenue": {
+    "this_year": [
+      {"month":"2025-03","value":90000},
+      {"month":"2025-04","value":98000},
+      {"month":"2025-05","value":105000},
+      {"month":"2025-06","value":110000},
+      {"month":"2025-07","value":115000},
+      {"month":"2025-08","value":98000},
+      {"month":"2025-09","value":120000},
+      {"month":"2025-10","value":125000},
+      {"month":"2025-11","value":130000},
+      {"month":"2025-12","value":140000},
+      {"month":"2026-01","value":150000},
+      {"month":"2026-02","value":160000}
+    ],
+    "last_year": [
+      {"month":"2024-03","value":80000},
+      {"month":"2024-04","value":87000},
+      {"month":"2024-05","value":92000},
+      {"month":"2024-06","value":100000},
+      {"month":"2024-07","value":102000},
+      {"month":"2024-08","value":94000},
+      {"month":"2024-09","value":108000},
+      {"month":"2024-10","value":112000},
+      {"month":"2024-11","value":118000},
+      {"month":"2024-12","value":125000},
+      {"month":"2025-01","value":135000},
+      {"month":"2025-02","value":145000}
+    ]
+  },
+  "top_categories": [
+    {"category":"Électronique","value":350000},
+    {"category":"Maison","value":220000},
+    {"category":"Mode","value":180000},
+    {"category":"Épicerie","value":140000},
+    {"category":"Sport","value":120000}
+  ],
+  "regions": [
+    {"region":"Île-de-France","value":420000},
+    {"region":"Auvergne-Rhône-Alpes","value":210000},
+    {"region":"Provence-Alpes-Côte d'Azur","value":160000},
+    {"region":"Occitanie","value":140000},
+    {"region":"Hauts-de-France","value":120000}
+  ]
+}
